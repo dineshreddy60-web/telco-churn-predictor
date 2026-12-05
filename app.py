@@ -8,7 +8,7 @@ st.write("Predict individual customer churn, upload batch CSV files, and inspect
 
 @st.cache_resource
 def load_model():
-    return joblib.load("models/churn_pipeline.joblib")
+    return joblib.load("churn_pipeline.joblib")
 
 model = load_model()
 
